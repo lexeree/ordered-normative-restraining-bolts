@@ -19,10 +19,10 @@ if __name__ == "__main__":
     dfa1 = DeliveryDFA(reward=1)
     dfa2 = DangerDFA(reward=1)
 
-    ntrain = 100000
-    epsilon = 0.25
-    alpha = 0.1
-    gamma = 0.925
+    ntrain = 500000
+    epsilon = 0.2577
+    alpha = 0.2288
+    gamma = 0.9989
     max_episode_steps = 35
 
     w = get_weights(env=env,
