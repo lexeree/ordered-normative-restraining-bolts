@@ -32,6 +32,6 @@ if __name__ == "__main__":
     dfa1.reward = w[1]
     dfa2.reward = w[2]
 
-    a = ONRBAgent1(env=env, dfa_list=[dfa1, dfa2], ntrain=100000, epsilon=0.25, alpha=0.1, gamma=0.925, max_episodes_steps=35)
+    a = ONRBAgent1(env=env, dfa_list=[dfa1, dfa2], ntrain=ntrain, epsilon=epsilon, alpha=alpha, gamma=gamma, max_episodes_steps=max_episode_steps)
     a.train(save="[ONRB-learner] conflicting_norms")
     a.evaluate()
